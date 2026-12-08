@@ -1,2 +1,0 @@
-# Kuryanovich
-Labs 
