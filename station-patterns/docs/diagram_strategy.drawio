@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net" modified="2026-12-15T00:00:00.000Z" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="strategy" name="Strategy">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="2" value="&lt;&lt;interface&gt;&gt;&#xa;TariffStrategy" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="270" y="80" width="280" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="3" value="+ calculate(station: Station, wagons: int): double" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="2">
+          <mxGeometry y="40" width="280" height="26" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="4" value="StandardTariff" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="240" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="5" value="+ calculate(station: Station, wagons: int): double" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="4">
+          <mxGeometry y="26" width="220" height="26" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="6" value="DiscountTariff" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="240" width="220" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="7" value="+ calculate(station: Station, wagons: int): double" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="6">
+          <mxGeometry y="26" width="220" height="26" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="8" value="Station&#xa;(данные для расчёта)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="290" y="390" width="240" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="9" value="" style="endArrow=block;endFill=0;dashed=1;html=1;" edge="1" parent="1" source="4" target="2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="10" value="реализует" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" connectable="0" parent="9">
+          <mxGeometry x="0.1" relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="11" value="" style="endArrow=block;endFill=0;dashed=1;html=1;" edge="1" parent="1" source="6" target="2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="12" value="реализует" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" connectable="0" parent="11">
+          <mxGeometry x="0.1" relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="13" value="" style="endArrow=open;html=1;dashed=1;" edge="1" parent="1" source="2" target="8">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="14" value="использует" style="text;html=1;align=center;verticalAlign=middle;" vertex="1" connectable="0" parent="13">
+          <mxGeometry x="0.1" relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="15" value="Стратегия (Strategy)&#xa;интерфейс способа расчёта" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="590" y="80" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="16" value="Конкретные стратегии" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="590" y="360" width="220" height="50" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
